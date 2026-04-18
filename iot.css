@@ -1,0 +1,130 @@
+/* ---------- Base ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+  padding: 0;
+}
+
+/* ---------- Header ---------- */
+header {
+  background: linear-gradient(135deg, #7b3a39, #a85a59);
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ---------- Layout ---------- */
+.layout {
+  display: flex;
+  gap: 30px;
+  margin: 30px auto;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+
+/* ---------- Sidebar ---------- */
+.sidebar {
+  flex: 0 0 280px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  text-align: center;
+  position: sticky;
+  top: 20px;
+}
+
+.sidebar img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+.sidebar img:hover {
+  transform: scale(1.05);
+}
+
+/* Sidebar nav buttons */
+.nav-btn {
+  display: block;
+  background: #7b3a39;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+.nav-btn:hover {
+  background: #a85a59;
+  transform: translateY(-2px);
+}
+
+/* ---------- Main Content ---------- */
+.content {
+  flex: 1;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* Headings */
+.content h3 {
+  margin: 20px 0 10px;
+  font-size: 1.3rem;
+  color: #7b3a39;
+  position: relative;
+}
+.content h3::before {
+  content: "◆";
+  color: #a85a59;
+  margin-right: 8px;
+  font-size: 0.8rem;
+}
+
+/* Paragraphs */
+.content p {
+  margin-bottom: 15px;
+  color: #444;
+  line-height: 1.7;
+}
+
+/* Links inside text */
+.content a {
+  color: #7b3a39;
+  text-decoration: none;
+  border-bottom: 1px dashed #a85a59;
+  transition: color 0.3s;
+}
+.content a:hover {
+  color: #a85a59;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+  }
+  .sidebar {
+    position: static;
+    margin-bottom: 20px;
+  }
+}
